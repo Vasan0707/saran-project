@@ -1,0 +1,22 @@
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #EEF2F7;
+  font-weight: 700;
+}
+
+.body {
+  padding: 20px;
+}
+
+.footer {
+  padding: 12px 20px;
+  border-top: 1px solid #EEF2F7;
+  background: #FAFBFC;
+}

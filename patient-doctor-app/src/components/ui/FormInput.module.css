@@ -1,0 +1,13 @@
+.field { display: flex; flex-direction: column; gap: 8px; }
+.label { font-size: 14px; color: var(--color-muted); font-weight: 600; }
+.input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+  background: var(--color-white);
+}
+.input:focus { border-color: var(--color-primary); box-shadow: 0 0 0 4px rgba(0,123,255,0.12); }
+.error { border-color: #EF4444; }
+.errorText { color: #B91C1C; font-size: 12px; }

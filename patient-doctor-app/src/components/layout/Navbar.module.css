@@ -1,0 +1,26 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background: var(--color-white);
+  border-bottom: 1px solid #EEF2F7;
+  z-index: 50;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.logo {
+  font-weight: 800;
+  color: var(--color-primary);
+  font-size: 20px;
+}
+.menu { display: flex; gap: 20px; }
+.menu a { color: #374151; font-weight: 600; }
+.menu a:hover { color: var(--color-primary); }
+.active { color: var(--color-primary); }
+
+@media (max-width: 768px) {
+  .menu { gap: 14px; }
+}
